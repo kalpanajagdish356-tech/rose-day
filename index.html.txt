@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Rose Day Fiza</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #ff5f9e, #ff9a9e);
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        position: relative;
+        z-index: 2;
+        padding: 60px 20px;
+    }
+
+    h1 {
+        font-size: 3em;
+    }
+
+    h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: 1.3em;
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.6;
+    }
+
+    .teddy {
+        font-size: 120px;
+        margin-top: 30px;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    /* Falling roses */
+    .rose {
+        position: absolute;
+        top: -50px;
+        font-size: 30px;
+        animation: fall linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes fall {
+        0% {
+            transform: translateY(-50px) rotate(0deg);
+        }
+        100% {
+            transform: translateY(110vh) rotate(360deg);
+        }
+    }
+
+    footer {
+        margin-top: 40px;
+        font-size: 1em;
+        opacity: 0.9;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Falling Roses -->
+<script>
+    const roseCount = 25;
+    for (let i = 0; i < roseCount; i++) {
+        let rose = document.createElement("div");
+        rose.className = "rose";
+        rose.innerHTML = "🌹";
+        rose.style.left = Math.random() * 100 + "vw";
+        rose.style.animationDuration = (3 + Math.random() * 5) + "s";
+        rose.style.fontSize = (20 + Math.random() * 30) + "px";
+        document.body.appendChild(rose);
+    }
+</script>
+
+<div class="container">
+    <h1>Happy Rose Day 🌹</h1>
+    <h2>Fiza 💖</h2>
+
+    <p>
+        Just like these roses falling from the sky,
+        my feelings for you are endless.
+        May your life always be filled with love,
+        smiles, and beautiful moments.
+    </p>
+
+    <div class="teddy">🧸💗</div>
+
+    <footer>
+        With lots of love 💫
+    </footer>
+</div>
+
+</body>
+</html>
